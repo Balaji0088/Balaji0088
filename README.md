@@ -6,7 +6,7 @@
 <img src="about.svg" alt="Data Analyst. Ask me about Python, SQL and data analytics. Learning analytics and visual tools. Looking for a data analyst internship. I love drawing." width="100%">
 
 <h3 align="center">Case file</h3>
-<a href="https://github.com/Balaji0088/zippto-night-owl"><img src="case.svg" alt="Zippto Night Owl case file: night margin per order by city, with a suggested action for each. Open the project." width="100%"></a>
+<a href="https://github.com/Balaji0088/zippto-night-owl"><img src="case.svg" alt="Zippto Night Owl case file: night Built for India AI Open 2026 with help from an AI assistant." width="100%"></a>
 
 <h3 align="center">Toolkit</h3>
 <img src="toolkit.svg" alt="Python, SQL, pandas, NumPy, Streamlit, GitHub, MySQL, C, Scala, HTML, CSS" width="100%">
