@@ -26,7 +26,7 @@
 <h3 align="center">Let's connect and have a chat</h3>
 <img src="connect.svg" alt="Here are four ways to contact me." width="100%">
 <p align="center">
-<a href="https://linkedin.com/in/balaji-vallepu"><img src="c-linkedin.svg" alt="Connect with me on LinkedIn." width="410"></a>
+<a href="https://www.linkedin.com/in/balajivallepu17/"><img src="c-linkedin.svg" alt="Connect with me on LinkedIn." width="410"></a>
 <a href="https://www.leetcode.com/balaji_vallepu"><img src="c-leetcode.svg" alt="See my LeetCode profile." width="410"></a>
 <a href="https://instagram.com/balajibalu8808"><img src="c-instagram.svg" alt="Follow me on Instagram." width="410"></a>
 <a href="mailto:balajivallepu08@gmail.com"><img src="c-email.svg" alt="Send me an email." width="410"></a>
