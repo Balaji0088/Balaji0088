@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Hey! I'm Balaji, Data Analyst." width="100%">
+<img src="banner.svg" alt="Hey! I'm Balaji,Aspiring Data Analyst." width="100%">
 
 <img src="tagline.svg" alt="Turning messy data into clear decisions." width="100%">
 
